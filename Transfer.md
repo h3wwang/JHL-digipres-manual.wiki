@@ -12,7 +12,7 @@ _Note that platforms may change over time and will need to be updated_
 |iCloud| |
 |iMessages| |
 |LinkedIn | |
-| Facebook | |
+| Facebook |[Step by Step Facebook Data Download Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Facebook) |
 | Websites | | 
 
 ## On-Site Acquisition File Transfers
