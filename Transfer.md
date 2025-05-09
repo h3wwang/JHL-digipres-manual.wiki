@@ -8,7 +8,7 @@ _Note that platforms may change over time and will need to be updated_
 | Computer files, laptop, external hard drives| |
 | DropBox | |
 | Google Drive | |
-| Email | | 
+| Gmail |[Step by Step Gmail Export Insturctions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Gmail)| 
 |iCloud| |
 |iMessages| |
 |LinkedIn | |
