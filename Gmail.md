@@ -33,7 +33,7 @@ Screenshot of download options
 Note that depending on the file size it could take longer than a day to received the download _plan accordingly if you are on a site visit_
 
 Screenshot of email notification 
-****
+
 14. Once you locate the email and open it, click download your files
 Screenshot of email
 Drag and drop the zip files in the shared Google Drive folder 
