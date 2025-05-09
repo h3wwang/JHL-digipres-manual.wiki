@@ -10,7 +10,7 @@ Gaining pre-ingest understanding of the type and volume of material being transf
 * rough estimate of extent (GB, TB) 
 
 ## Donor/Purchase Airtable Forms each have a born-digital material question  
-[INSERT SCREENSHOT] 
+![](https://github.com/h3wwang/JHL-digipres-manual/blob/main/Wiki-manual/airtable-digi-quest.png)
 * If any of the multiple-choice materials are present, the Digital Archivist gets an automatic Airtable notification 
 * Hilary will follow up with the assigned Curator and Collections team in Airtable to assess if the [supplemental born-digital Airtable](https://airtable.com/shrj85EekwVDRkEO3) form needs to be filled out: 
   * A. have the curator send to the contact to fill out 
