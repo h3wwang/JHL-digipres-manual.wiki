@@ -1,4 +1,4 @@
-#Using Google Takeout to Transfer from Gmail
+# Using Google Takeout to Transfer from Gmail
 
 ## Preparing for Download
 Prior to the site visit / transfer, discuss with the donor that they should pre organize their emails into folders.
