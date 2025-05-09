@@ -15,10 +15,37 @@ _Note that platforms may change over time and will need to be updated_
 | Facebook | |
 | Websites | | 
 
-## On-Site Acquisition
-Transfer workflow from a depositor's computer or hard drives off-site
-1. Check-list of hardware to pack 
+## On-Site Acquisition File Transfers
+If a Digital Preservation staff is joining a curator for an acquisition trip, it is important to fill out the [Born Digital Supplemental Airtable Form](https://airtable.com/appJy00zXlWyvaVRu/shrj85EekwVDRkEO3) prior to the visit. 
+This helps inform: 
+
+* Collect contextual information regarding what donors know about their born-digital material and assess where more information is needed to proceed
+* Appraise born-digital formats and content
+* Make plans regarding the technical feasibility of transfer depending on carrier types
+* Make recommendations regarding the method of transfer such as on-location or external hard drive transfers.
+* Use tools like write-blockers when necessary to protect files during appraisal and transfer.
+
+If a digital preservation staff cannot join the trip, schedule a Zoom call to walk through the depositor on selection and transfer via an external hard drive to mail to the John Hay. 
+
+Transfer workflow from a depositor's computer or hard drives [LINK TO STEP By STEP?] 
+1. Check-list of hardware to pack [Important to know what operating system the depositor is working on]
 2. Create a Google Drive Share folder with the depositor prior to site-visit 
-3. Create a copy of the transfer tracking template spreadsheet and save it to the destination folder in the shared drive created above [Once the files have been transferred the transfer tracking spreadsheet should be moved to the relevant JHL-Collection Files share drive
+3. Create a copy of the transfer tracking template spreadsheet and save it to the destination folder in the shared drive created above 
+* Once the files have been transferred the transfer tracking spreadsheet should be moved to the relevant JHL-Collection Files share drive
+
+**Considerations:**
+* Volume of born-digital material
+* Transfer time
+* Uniqueness of files
+* Active use of equipment
 
 ## Institutional Born-Digital Transfers
+Records should be transferred via Google Drive to the **University Archives Records Transfer Inventories** shared Google Drive. 
+1. Jennifer Betts, University Archivist, creates a dedicated share folder for the transferring department in the University Archives Records Transfer Inventories shared drive 
+2. Jennifer Betts creates a copy of the [Brown Records Transfer_Template ](https://docs.google.com/spreadsheets/d/1p5q5Crbmf76XFmAzS-wYXqZNB1Fpf-LvUNZBJmdJSrg/edit#gid=0) for the department.
+  * There is a tab for analog material inventory
+  * There is a tab for born-digital material inventory
+3. University Archivist has communicated with the depositor how to manage the folder structure. 
+4. Digital Archivists uses RCLONE to transfers the records to a local station for processing
+5. Transfer to the `Digital Preservation server/University Archives` folder for long-term storage
+6. Creates Accession in ArchivesSpace with Digital Object linking to `Preservation Server`
