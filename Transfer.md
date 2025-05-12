@@ -42,10 +42,11 @@ Transfer workflow from a depositor's computer or hard drives [LINK TO STEP By ST
 ## Institutional Born-Digital Transfers
 Records should be transferred via Google Drive to the **University Archives Records Transfer Inventories** shared Google Drive. 
 1. Jennifer Betts, University Archivist, creates a dedicated share folder for the transferring department in the University Archives Records Transfer Inventories shared drive 
+1. Transfers are also tracked in the [University Archives Departmental Transfer Airtable](https://airtable.com/apppIaqMQ7UD3GjIs/tblDHCBzry4w7L6L2/viw9HlkUL2gd2MAMF?blocks=hide)
 2. Jennifer Betts creates a copy of the [Brown Records Transfer_Template ](https://docs.google.com/spreadsheets/d/1p5q5Crbmf76XFmAzS-wYXqZNB1Fpf-LvUNZBJmdJSrg/edit#gid=0) for the department.
   * There is a tab for analog material inventory
   * There is a tab for born-digital material inventory
-3. University Archivist has communicated with the depositor how to manage the folder structure. 
-4. Digital Archivists uses RCLONE to transfers the records to a local station for processing
-5. Transfer to the `Digital Preservation server/University Archives` folder for long-term storage
-6. Creates Accession in ArchivesSpace with Digital Object linking to `Preservation Server`
+4. University Archivist has communicated with the depositor how to manage the folder structure. 
+1. Digital Archivists uses RCLONE to transfers the records from Google Drive to a local station for processing
+1. Transfer to the `Digital Preservation server/University Archives` folder for long-term storage
+1. Creates Accession in ArchivesSpace with Digital Object linking to `Preservation Server`
