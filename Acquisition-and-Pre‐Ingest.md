@@ -18,4 +18,4 @@ Gaining pre-ingest understanding of the type and volume of material being transf
   * A. have the curator send to the contact to fill out 
   * B. set up a time with the curator and contact to conduct a reference interview and fill out the form on their behalf (preferred) 
 
-Digital Archivist and curator coordinates born-digital transfer for material based on carrier type [LINK TO PAGE]
+Digital Archivist and curator coordinates born-digital transfer for material based on carrier type [instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Transfer) in the Transfer section of this Wiki.
