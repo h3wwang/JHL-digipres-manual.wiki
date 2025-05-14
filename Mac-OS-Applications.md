@@ -35,14 +35,15 @@ See processing email section for processing emails. [ADD LINK]
 * Accessing iMessages will depend on whether the depositor has their iPhone and Mac computer synced or not. 
   - If the iPhone **is backed up** on the Mac you can access the iMessage Library and create a backup 
   - If the iPhone **is not backed up** on the Mac you will need to use **iMazing**
+### Export and Transfer workflow
 
-### iMessages synced to the Message App on Mac computer
+#### iMessages synced to the Message App on Mac computer
 
 **BETA**
 For depositor running Big Sur OS onwards the Message App library is saved in a chat.db (database file) in `~Library/Messages`. This is not human-readable and will need to be extracted. 
 1. Export a copy of the chat.db
 1. Use OpenSource [imessage-exporter from GitHub](https://github.com/ReagentX/imessage-exporter) to run on the chat.db database to export to .txt files. 
-   - Additional [Documentation] (https://docs.rs/imessage-database/latest/imessage_database/index.html) 
+   - Additional [Documentation](https://docs.rs/imessage-database/latest/imessage_database/index.html)
 
 **DEPRECATED**:
 **UPDATE**: The Archive folder is no longer created from Big Sur onwards. The Messages app are now saved in chat.db file in Library/Messages is not human-readable. 
@@ -59,9 +60,34 @@ additionally, you'll lose attachments in the conversion, which
 leaves the added fun of having to sift through the Attachments folder in 
 `~/Library/Messages`.
 
+#### iMessages not synced to Mac computer
 
+If the donor does not use the Messages app on the computer, purchase a license with [iMazing]
+(https://imazing.com/?gad_source=1). (Johanna Fernandez papers example). One license gives you three devices to backup. 
 
-### Export and Transfer workflow
+1. Create a backup of the Messages app from the depositor's iPhone to the iMazing application on a Hay processing Mac. (**Note: backups can take a significant amount of time!**)
+2. Once the backup has been made locally to Hay, you can batch-select the threads you want to export to various file formats (preferred is .txt files). Attachments will have to be individually exported by message threads. 
+
+#### iMazing 
+[iMazing Guide](https://imazing.com/guides/how-to-save-iphone-text-messages-sms-and-imessages-to-your-computer)
+1. Open iMazing application
+1. Connect iPhone to computer via cable
+1. Within iMazing application select the iPhone in question and select the Message application 
+1. Back up option (select the bottom option) 
+1. Once the backup is complete you can unplug the iPhone 
+1. Close out of iMazing and restart to make sure the Message directory saved 
+1. File Path: `~Library/Application Support/iMazing/Backups`
+1. Select the message thread in question, decide on type of export, PDF, CSV, txt 
 
 
 ## Photos Library
+
+The Photos Library on a Mac is stored under one 'file' typically located in the `Users\[user_profile]\Pictures\Photos Library.photoslibrary` path
+
+To view the files within the application without opening Photos Library:
+1. right click on Photos Library.photoslibrary → select Show Package Contents 
+1. A file directory should open within Finder
+1. Locate the Master's folder
+1. Photos should be organized by year 
+1. Use RSYNC to create a copy of the folders in question
+
