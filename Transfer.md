@@ -13,7 +13,7 @@ _Note that platforms may change over time and will need to be updated_
 |Apple Mail| [Step by Step Apple Mail Export Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#apple-mail)|
 |iMessages|[Step by Step iMessages Extraction Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#imessages)|
 |Apple Photos App| [Step by Step Photos Extraction Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#imessages) |
-|LinkedIn | |
+|LinkedIn | [Step by Step LinkedIn Data Download Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/LinkedIn) |
 | Facebook |[Step by Step Facebook Data Download Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Facebook) |
 | Websites | | 
 
