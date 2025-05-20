@@ -17,6 +17,10 @@ _Note that platforms may change over time and will need to be updated_
 | Facebook |[Step by Step Facebook Data Download Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Facebook) |
 | Websites | | 
 
+## 'Remote' File Transfers
+_Note: Many online platforms now require two-factor authentication to access an email account, social media account etc. If the donor is living it is best to walk through the process of exporting their data together. If the donor is deceased, you will need to work with the family member or friend who has access to the account to determine where the two-factor authentication goes to and coordinate access._ 
+
+
 ## On-Site Acquisition File Transfers
 If a Digital Preservation staff is joining a curator for an acquisition trip, it is important to fill out the [Born Digital Supplemental Airtable Form](https://airtable.com/appJy00zXlWyvaVRu/shrj85EekwVDRkEO3) prior to the visit. 
 This helps inform: 
