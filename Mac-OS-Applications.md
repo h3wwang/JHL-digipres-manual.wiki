@@ -2,6 +2,10 @@
 
 This page outlines how to access and transfer files from Apple applications. 
 
+## iCloud
+
+
+
 ## Apple Mail
 * Our preferred file format for exporting emails from Apple Mail is `.MBOX` files 
 * It is best to organize the email threads into folders before export. This should be a conversation between the curator, depositor, and the Digital Archivist prior to transfer.
