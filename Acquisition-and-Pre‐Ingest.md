@@ -24,9 +24,14 @@ Gaining pre-ingest understanding of the type and volume of material being transf
 * Any unique and/or deprecated file formats
 * Locations of all the files in question 
 * rough estimate of extent (GB, TB) 
-* Research Access method for these materials (See Access Methods)
+* Research Access method for these materials --> See [Access Method Types](https://github.com/h3wwang/JHL-digipres-manual/wiki/Born%E2%80%90Digital-Access-Methods)
 
-Digital Archivist and curator coordinates born-digital transfer for material based on carrier type [instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Transfer) in the Transfer section of this Wiki.
+  * _It is important to gather this information before processes because it impacts our workflow_
 
-## Born-Digital Access Methods (should this be it's own page?)  
+***
+
+### Coordinating Transfer
+* After the Deed of Gift or Purchase agreement is signed and received 
+* Digital Archivist and curator coordinat born-digital transfer for material based on carrier type [instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Transfer) in the Transfer section of this Wiki.
+
 
