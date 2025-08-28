@@ -4,7 +4,7 @@ This wiki provides workflow and instructions for the John Hay Library Special Co
 ## Overview of born-digital life-cycle 
 This manual breaks down workflows into 5 major sections.  
 
-### Acquisition Pre-Ingest 
+### [Acquisition Pre-Ingest](https://github.com/h3wwang/JHL-digipres-manual/wiki/Acquisition-and-Pre%E2%80%90Ingest)
 * Gift or Purchase Airtable 
 * Born-digital questionnaire 
 ### Transferring files to Hay 
