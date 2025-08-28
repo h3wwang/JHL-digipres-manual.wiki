@@ -7,7 +7,7 @@ This manual breaks down workflows into 5 major sections.
 ### [Acquisition Pre-Ingest](https://github.com/h3wwang/JHL-digipres-manual/wiki/Acquisition-and-Pre%E2%80%90Ingest)
 * Gift or Purchase Airtable 
 * Born-digital questionnaire 
-### Transferring files to Hay 
+### [Transferring files to Hay](https://github.com/h3wwang/JHL-digipres-manual/wiki/Transfer)
 * How to transfer files based on location and carrier type
 * Site Visits
 ### Accessioning and Processing 
