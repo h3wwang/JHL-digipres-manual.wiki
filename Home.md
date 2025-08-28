@@ -2,25 +2,46 @@
 This wiki provides workflow and instructions for the John Hay Library Special Collections born-digital processing workflows. 
 
 ## Overview of born-digital life-cycle 
-This manual breaksdown workflows into 5 major sections.  
-| Aquisition Pre-Ingest | Transferring | Accessioning & Processing | Preservation Storage | Cataloging |
-| ------- | ------ | ------ | ------ | ------ |
-| Pre-Ingest worklfows <ul><li>Airtable questionnaires</li></ul> | How to transfer files based on location and carrier type <ul><li>Site visit</li>| Accessioning and Processing workflows | Packaging for preservation based on access type <ul><li>local Preservation Server</li><li>Brown Digital Repository</li><li>Public Collections on Google Drive</li></ul> | How to describe collection material for ArchivesSpace, RIAMCO, Alma |
+This manual breaks down workflows into 5 major sections.  
 
-### Aquisition Pre-Ingest 
+### Acquisition Pre-Ingest 
 * Gift or Purchase Airtable 
-* Born-digital questionnair 
+* Born-digital questionnaire 
 ### Transferring files to Hay 
+* How to transfer files based on location and carrier type
+* Site Visits
 ### Accessioning and Processing 
-### Preservation Storage
+* Workflows for running reports
+* ArchivesSpace Accessioning (maybe with lives with cataloging)
+### Preservation Storage & Access
+Packaging for preservation based on access type
+* local Preservation Server
+* Brown Digital Repository
+* Public Collections on Google Drive
+* Physical media storage
 ### Cataloging
 * ArchivesSpace
+  * Arrange, describe, digital archival objects (DAO)
 * RIAMCO
 * Alma
+  * Holding type
 
+## Legacy Removable Media
+<details>
+<summary>Workflow lifecycle for handing legacy removable media from acquisition to vendor reformatting</summary> 
+
+* Magnetic Media
+  * VHS
+  * Cassettes
+  * Betamax
+  * Floppy Disks & Zip Disks
+* Film Reels
+
+</details>
 
 ## Tool Registry 
-In-house Tools we use
-* Hardware
-* Software
+In-house tools we use to transfer, accession, and process born-digital materials
  
+| Hardware | Software |
+| ------- | ------ |
+| Primary list of hardware used when transferring born-digital files | Software we use for accessioning and processing born-digital files | 
