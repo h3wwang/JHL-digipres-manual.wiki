@@ -5,7 +5,7 @@ This page outlines how to access and transfer files from Apple applications.
 ## iCloud
 Depositors can either send a download URL link or depositors can give us account access to download. Note for account access you will need to coordinate two-factor authentication. 
 
-
+* **Important to note** Downloading files form iCloud changed the creation date to the date of the download
 
 
 ## Apple Mail
