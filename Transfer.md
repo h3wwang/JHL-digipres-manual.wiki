@@ -7,7 +7,7 @@ _Note that platforms may change over time and will need to be updated_
 | ----| ---- |
 | Computer files, laptop, external hard drives| |
 | DropBox | |
-| Google Drive | |
+| Google Drive |[Step by Step Google Drive download] (https://github.com/ShellyYBlack/rclone_copy_rename/tree/main)|
 | Gmail |[Step by Step Gmail Export Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Gmail)| 
 |iCloud| |
 |Apple Mail| [Step by Step Apple Mail Export Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#apple-mail)|
