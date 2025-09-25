@@ -87,15 +87,91 @@ Log in and authorize rclone for access via Gmail.
 
 13. Configure this as a Shared Drive (Team Drive)?
 * `Yes` only if the Gdrive is a shared drive
-* `No` if Google folder is just shared with you
+* `No` if Google Folder in your drive ([for shared with you Google Folders](https://github.com/h3wwang/JHL-digipres-manual/wiki/Google-Drive/_edit#accessing-shared-with-me-google-folders))
 ```
 y) Yes
 n) No
 y/n> n
 ```
 14. Keep this “[NAMED_Remote]” remote? → leave blank (default) > enter
-15. Quite the config → q > enter
+15. Quit the config → q > enter
 
-### Download with rclone 
+### Accessing ‘Shared with Me’ Google folders
 
+1. Create new remote config follow steps 1-12 in the New Configuration section above.
+2. At step 13 → Configure this as a Shared Drive? N > enter
+3. By selecting N, you are creating a remote to your main **Drive folder**
+4. Keep this “[gdrive_name]” remote? → leave blank (default) > enter
+5. Quit the config → q > enter
 
+You have now created a new remote to your Google Drive.
+
+6. Test if rclone can access ‘shared with me’ folders and files 
+7. `rclone --drive-shared-with-me lsd [name_of_remote]:` 
+8. Terminal should print all the shared folders and files 
+
+To access the files in a specific shared with you folder you will continue to use the flag but add the file path to your remote name
+
+`rclone --drive-shared-with-me lsd “[name of remote]:foldername”`
+
+9. You can now use different rclone commands to pull metadata or copy the files 
+10. To print size (defaults to recursive) of a directory and number of files: 
+` rclone --drive-shared-with-me size “[name of remote]:foldername”`
+
+**Note: Due to Google drive specifications, some files sizes are not readable, rclone with print the number of files read as zero bytes.**
+
+***
+
+## Download with rclone: 
+1. From terminal
+ `rclone copy "[remote_name:folder/path/in/googledrive]""[local/file/path/to/destination]"`
+
+## Upload with rclone:
+1. From terminal `cd` into the directory with the files to upload 
+2. type `rclone` > enter
+3. `rclone copy "[local/file/path]" "[remote_name:path/to/folder]"
+
+Example 
+
+```
+rclone copy “Zoom” “gdrive_pembroke:Donnor_name/Zoom_files”
+
+```
+***
+
+## Quirks to beware of
+
+### Duplicate file names:
+* Google Drive allows duplicate file names within the same folder 
+* Rclone will skip these upon download 
+* It will print the file path to the skipped item, but then we’d have to manually go copy those files 
+
+* Downloading from Google into a zip (the system renames the duplicate file with a (#)) will alter the created and modification date to the date of the download or a completely incorrect date.
+
+#### Solution
+
+Provided by Shelly Black 
+Bash script that incorporates the lsf and copyid commands
+* rclone [dedupe](https://rclone.org/commands/rclone_dedupe/) to rename all duplicates at the source. Perhaps that's not ideal for the original copy of the files. 
+* Get a list of the files that are duplicates/skipped and then copy them later using the -[-copyid](https://rclone.org/drive/#copyid) option and have the output name be a different filename? 
+* You could find the file IDs using the [lsf](https://rclone.org/commands/rclone_lsf/) command ("--format pi" to list the path and ID).
+
+```
+#!/bin/bash
+
+# List all files and IDs, and save as TXT
+rclone lsf -R --files-only --format pi GDrive:Born\ Digital/Born\ Digital\ Initiative\ 1.0/Electronic\ File\ Transfers/Shelly_Test > $HOME/Desktop/path_ID_list.txt
+# For numbering logic to work, duplicate names need to be grouped together
+sort -n -o $HOME/Desktop/path_ID_list.txt $HOME/Desktop/path_ID_list.txt 
+
+while IFS=';' read -r path ID
+do
+    if ! [ -f $HOME/Desktop/rclone/"$path" ]; then
+        rclone backend copyid -Pv --log-file $HOME/Desktop/log.txt GDrive: $ID $HOME/Desktop/rclone/"$path"
+        i=1
+    elif [ -f $HOME/Desktop/rclone/"$path" ]; then
+        rclone backend copyid -Pv --log-file $HOME/Desktop/log.txt GDrive: $ID $HOME/Desktop/rclone/"${path%.*}"_copy""$i""."${path##*.}"
+    fi
+    (( ++i ))
+done < $HOME/Desktop/path_ID_list.txt
+```
