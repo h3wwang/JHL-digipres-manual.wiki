@@ -150,8 +150,8 @@ rclone copy “Zoom” “gdrive_pembroke:Donnor_name/Zoom_files”
 
 #### Solution
 
-Provided by Shelly Black 
-Bash script that incorporates the lsf and copyid commands
+Provided by Shelly Black [Github](https://github.com/ShellyYBlack/rclone_copy_rename/tree/main)
+Bash script that incorporates the `lsf` and `copyid` commands
 * rclone [dedupe](https://rclone.org/commands/rclone_dedupe/) to rename all duplicates at the source. Perhaps that's not ideal for the original copy of the files. 
 * Get a list of the files that are duplicates/skipped and then copy them later using the -[-copyid](https://rclone.org/drive/#copyid) option and have the output name be a different filename? 
 * You could find the file IDs using the [lsf](https://rclone.org/commands/rclone_lsf/) command ("--format pi" to list the path and ID).
