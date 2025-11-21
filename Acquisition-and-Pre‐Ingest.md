@@ -32,6 +32,6 @@ Gaining pre-ingest understanding of the type and volume of material being transf
 
 ### Coordinating Transfer
 * After the Deed of Gift or Purchase agreement is signed and received 
-* Digital Archivist and curator coordinat born-digital transfer for material based on carrier type [instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Transfer) in the Transfer section of this Wiki.
+* Digital Archivist and curator coordinate born-digital transfer for material based on carrier type [instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Transfer) in the Transfer section of this Wiki.
 
 
