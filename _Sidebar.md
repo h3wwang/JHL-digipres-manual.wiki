@@ -1,7 +1,7 @@
 [Home](https://github.com/h3wwang/JHL-digipres-manual/wiki)
 1. [Acquisition | Pre-Ingest](https://github.com/h3wwang/JHL-digipres-manual/wiki/Acquisition-and-Pre%E2%80%90Ingest)
 2. [Transferring files to Hay](https://github.com/h3wwang/JHL-digipres-manual/wiki/Transfer)
-* Removable Media
+* [Removable Media](https://github.com/h3wwang/JHL-digipres-manual/wiki/Transfer#removable-media)
 * Digital 
   * Mac OS Applications
     * [iMessages](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#imessages)
