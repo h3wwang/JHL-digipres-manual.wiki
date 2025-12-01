@@ -1,22 +1,5 @@
 # Carrier Type Overview
-How we transfer materials to the John Hay will depend on where the files live. This section outlines steps for each type. 
-
-## Born-Digital 
-_Note that platforms may change over time and will need to be updated_
-
-| Carrier Type | Step-by-step Instructions |
-| ----| ---- |
-| Computer files, laptop files,| |
-| DropBox | |
-| Google Drive |[Step by Step Google Drive download or upload](https://github.com/h3wwang/JHL-digipres-manual/wiki/Google-Drive)|
-| Gmail |[Step by Step Gmail Export Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Gmail)| 
-|iCloud| |
-|Apple Mail| [Step by Step Apple Mail Export Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#apple-mail)|
-|iMessages|[Step by Step iMessages Extraction Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#imessages)|
-|Apple Photos App| [Step by Step Photos Extraction Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#photos-library) |
-|LinkedIn | [Step by Step LinkedIn Data Download Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/LinkedIn) |
-| Facebook |[Step by Step Facebook Data Download Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Facebook) |
-| Websites | | 
+How we transfer materials to the John Hay will depend on the native file format type. This section outlines steps for each type. 
 
 ## Removable Media 
 As of 2024 JHL does not reformat legacy media in-house. Our goal is to package media for a vendor to reformat. 
@@ -42,6 +25,25 @@ Glossary of removable media and terms that have been used in the past:
 |Optical Disk|CD, compact disk, CD disks, DVD|inhouse|
 |External hard drive||inhouse|
 |Thumb drive|Thumb, drive|inhouse|
+
+***
+
+## Born-Digital 
+_Note that platforms may change over time and will need to be updated_
+
+| Carrier Type | Step-by-step Instructions |
+| ----| ---- |
+| Computer files, laptop files,| |
+| DropBox | |
+| Google Drive |[Step by Step Google Drive download or upload](https://github.com/h3wwang/JHL-digipres-manual/wiki/Google-Drive)|
+| Gmail |[Step by Step Gmail Export Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Gmail)| 
+|iCloud| |
+|Apple Mail| [Step by Step Apple Mail Export Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#apple-mail)|
+|iMessages|[Step by Step iMessages Extraction Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#imessages)|
+|Apple Photos App| [Step by Step Photos Extraction Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Mac-OS-Applications#photos-library) |
+|LinkedIn | [Step by Step LinkedIn Data Download Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/LinkedIn) |
+| Facebook |[Step by Step Facebook Data Download Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Facebook) |
+| Websites | | 
 
 ## 'Remote' File Transfers
 _Note: Many online platforms now require two-factor authentication to access an email account, social media account etc. If the donor is living it is best to walk through the process of exporting their data together. If the donor is deceased, you will need to work with the family member or friend who has access to the account to determine where the two-factor authentication goes to and coordinate access._ 
