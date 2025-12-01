@@ -29,18 +29,8 @@ Packaging for preservation based on access type
 * Physical media storage
 
 
-## Legacy Removable Media [possibly move to carrier type location]
-<details>
-<summary>Workflow lifecycle for handing legacy removable media from acquisition to vendor reformatting</summary> 
+***
 
-* Magnetic Media
-  * VHS
-  * Cassettes
-  * Betamax
-  * Floppy Disks & Zip Disks
-* Film Reels
-
-</details>
 
 ## Tool Registry 
 In-house tools we use to transfer, accession, and process born-digital materials
