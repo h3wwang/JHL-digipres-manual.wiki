@@ -72,6 +72,7 @@ Note: Software is prone to updates and modifications that may not be updated in 
 |Python|Commandline|Scripts to batch run processes such as converting files, finding files or paths, etc |
 |Rclone|Commandline| Downloading, uploading batch files to cloud storage (Google Drive, Dropbox, etc) ||
 |Renamer(lite)|GUI for Windows|Batch file renaming||
+|Robocopy|Commandline for Windows|Built in utility to transfer files locally||
 |rsync|Commandline for macOS| Transferring files locally or to the server||
 |Sigfried|Commandline & Browser|Brunnhilde dependency to ID file formats. Browser, you can drag and drop a file|https://www.itforarchivists.com/siegfried|
 |Starfish|Browser|Server maintenance platform used by OIT (only used by Digital Archivist)||
