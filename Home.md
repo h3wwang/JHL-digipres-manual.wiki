@@ -61,7 +61,7 @@ Note: Software is prone to updates and modifications that may not be updated in 
 |bagit|commandline|Script to package files for preservation storage (AIP)||
 |bash|Commandline for macOS|Script to run simple command transformations||
 |Bulk Extractor|Commanline for macOS|Brunnhilde dependencey to ID Personal Identifying Information||
-|Brunnhilde|Commandline for macOS| Scripts package to generate reports on files and directories. PII, duplicates, dates, viruses ||
+|Brunnhilde|Commandline for macOS| Scripts package to generate reports on files and directories. PII, duplicates, dates, viruses |[Instructions](https://github.com/h3wwang/JHL-digipres-manual/wiki/Brunnhilde-Instructions/_edit#instructions) |
 |ClamAV|Commandline|Script to virus scan files and directories. Can only scan up to 2 GB!!||
 |DROID|GUI for Windows|Reports for file format identification||
 |Homebrew|Commandline for macOS|Downloading packages|
