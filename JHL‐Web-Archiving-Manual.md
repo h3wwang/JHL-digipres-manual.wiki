@@ -1,0 +1,1 @@
+Adapt Google Doc Web Archiving Manual
