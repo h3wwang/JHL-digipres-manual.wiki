@@ -2,7 +2,7 @@
 This wiki provides workflow and instructions for the John Hay Library's born-digital and removable media processing workflows. 
 
 ## Overview of born-digital life-cycle 
-This manual breaks down workflows into 5 major sections.  
+This manual breaks down workflows into 4 major sections.  
 
 ### [Acquisition Pre-Ingest](https://github.com/h3wwang/JHL-digipres-manual/wiki/Acquisition-and-Pre%E2%80%90Ingest)
 * Gift or Purchase Airtable 
@@ -55,9 +55,19 @@ In-house tools we use to transfer, accession, and process born-digital materials
 ||| 
 
 ### Software we use in-house: 
-Note: software is prone to updates and modifications that may not be updated in the instructions yet. Please notify the Digital Archivist if an instruction is out of date. 
+Note: Software is prone to updates and modifications that may not be updated in the instructions yet. Please notify the Digital Archivist if an instruction is out of date. 
 
-| Software | Usage | Instructions |
-| ------- | ------ | --|
-| Software we use for accessioning and processing born-digital files | When do we use this? | Links|
+| Software | Type | Usage | Instructions |
+| ------- | ------ | --|---|
+| Software we use for accessioning and processing born-digital files | | When do we use this? | Links|
+|Airtable| Browser |Tracking acquisition information and initial information gathering||
+|ArchivesSpace| Browser |Primary collection record containing inventory and Digital Archival Object links to where the files are stored on the Preservation server and publicly |https://brownstaff.as.atlas-sys.com/|
+|Brunnhilde|Commandline for macOS| ||
+|DROID|GUI for Windows||
+||||
+||||
+||||
+||||
+|Rclone|Commandline| Downloading, uploading batch files to cloud storage (Google Drive, Dropbox, etc) ||
+|rsync|Commandline for macOS| Copying files in macOS||
 ||||
