@@ -59,15 +59,27 @@ Note: Software is prone to updates and modifications that may not be updated in 
 
 | Software | Type | Usage | Instructions |
 | ------- | ------ | --|---|
-| Software we use for accessioning and processing born-digital files | | When do we use this? | Links|
+| Software we use for accessioning and processing born-digital files | Browser; commandline; system type | When do we use this? | Links|
 |Airtable| Browser |Tracking acquisition information and initial information gathering||
 |ArchivesSpace| Browser |Primary collection record containing inventory and Digital Archival Object links to where the files are stored on the Preservation server and publicly |https://brownstaff.as.atlas-sys.com/|
-|Brunnhilde|Commandline for macOS| ||
-|DROID|GUI for Windows||
-||||
-||||
-||||
-||||
+|bagit|commandline|Script to package files for preservation storage (AIP)||
+|bash|Commandline for macOS|Script to run simple command transformations||
+|Bulk Extractor|Commanline for macOS|Brunnhilde dependencey to ID Personal Identifying Information||
+|Brunnhilde|Commandline for macOS| Scripts package to generate reports on files and directories. PII, duplicates, dates, viruses ||
+|ClamAV|Commandline|Script to virus scan files and directories. Can only scan up to 2 GB!!||
+|DROID|GUI for Windows|Reports for file format identification||
+|Homebrew|Commandline for macOS|Downloading packages|
+|FFmpeg|Commandline|Scripts to manipulate audiovisual files, such as conversion||
+|MediaInfo|GUI for Windows, commandline for macOS|Metadata reports for audiovisual files||
+|Mailbagit|Commandline|Script to convert and package mail containers (MBOX, PTS, etc)||
+|PhotoRec|Commandline for macOS|Recover delted items||
+|Python|Commandline|Scripts to batch run processes such as converting files, finding files or paths, etc |
 |Rclone|Commandline| Downloading, uploading batch files to cloud storage (Google Drive, Dropbox, etc) ||
-|rsync|Commandline for macOS| Copying files in macOS||
-||||
+|Renamer(lite)|GUI for Windows|Batch file renaming||
+|rsync|Commandline for macOS| Transferring files locally or to the server||
+|Sigfried|Commandline & Browser|Brunnhilde dependency to ID file formats. Browser, you can drag and drop a file|https://www.itforarchivists.com/siegfried|
+|Starfish|Browser|Server maintenance platform used by OIT (only used by Digital Archivist)||
+|Sublime|GUI|Text editor to write scripts||
+|TerraCopy|GUI for Windows|Transferring files locally or to the server||
+|Tree|Commandline|Directory listing||
+|XnConvert|GUI|Batch converting image file||
